@@ -1,0 +1,6 @@
+{
+  "name": "TK Maxx PO Packing Label Generator",
+  "description": "Automatically extracts Purchase Order (PO) details to generate, split, and format official TK Maxx Europe packing labels into A4 PDF printable formats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
